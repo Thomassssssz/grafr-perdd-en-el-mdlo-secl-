@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+button {
+  background: #35a852;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+button:hover {
+  background: #2b8c44;
+}
+
+input {
+  padding: 9px;
+  width: 300px;
+  margin: 10px;
+}
+
+canvas {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.resultados {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 20px;
+}

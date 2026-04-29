@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Predicción con TensorFlow.js</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Predicción con TensorFlow.js</h1>
+
+      <button id="btnEntrenar">Entrenar Modelo</button>
+
+      <h2>Gráfica de Pérdida durante el Entrenamiento</h2>
+      <canvas id="graficaPerdida"></canvas>
+
+      <p id="resumenLoss"></p>
+
+      <h2>Predicción</h2>
+
+      <label>Valores de X separados por comas:</label>
+      <input type="text" id="valoresX" value="10, 20, 25" />
+
+      <button id="btnPredecir">Predecir</button>
+
+      <div class="resultados">
+        <p id="estado">Estado: Esperando entrenamiento...</p>
+
+        <h3>Resultados:</h3>
+        <ul id="listaResultados"></ul>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
